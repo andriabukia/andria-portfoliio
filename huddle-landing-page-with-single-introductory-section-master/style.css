@@ -1,0 +1,66 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.image{
+    height: 150px;
+    width: 300px;
+}
+
+body{
+    background-image: url(./images/bg-desktop.svg);
+    background-color: rgb(105, 20, 184);
+    background-repeat: no-repeat;
+    object-fit: cover;
+    background-size: cover;
+    background-position: center;
+}
+
+h1{
+    color: white;
+    font-size: 50px;
+}
+
+p{
+    color: white;
+    font-size: 24px;
+}
+
+button{
+    color: rgb(105, 38, 105);
+    background-color: aliceblue;
+    border-radius: 30px;
+    height: 45px;
+    width: 150px;
+    cursor: pointer;
+}
+nav{
+    padding: 40px;
+}
+.Center{
+    display: flex;
+    justify-content: center;
+    align-content: center;
+    gap: 50px;
+}
+
+.Community{
+    gap: 20px;
+    display: flex;
+    flex-direction: column;
+    height: 400px;
+    width: 500px;
+}
+
+.right{
+    gap: 20px;
+    display: flex;
+}
+
+.just{
+    display: flex;
+    justify-content: right;
+    margin-right: 80px;
+}
